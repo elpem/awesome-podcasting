@@ -29,6 +29,7 @@ As Reaper is one of the most used audio editing software, here are usefull plugi
 
 ## Video Editing
 - [Podcast Thumbnail Extractor](https://github.com/REMvisual/podcast-thumbnail-extractor) - Open-source AI thumbnail picker for podcast videos; local CV + CNN scoring, no cloud.
+- [SpokesX Video Transcript & SRT/WebVTT Converter](https://www.spokesx.com/tools/video-transcript-srt-vtt-converter) - Free browser-local SRT/WebVTT subtitle converter, intro-bumper millisecond timestamp shifter, indexable HTML5 episode transcript generator, and WCAG 2.2 audio-description gap planner with no account or file upload.
 
 ## Distance recording
 - [zencastr](https://zencastr.com) - A freemium platform for recording. Works on Chromium browsers
