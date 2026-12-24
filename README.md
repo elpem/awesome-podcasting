@@ -11,6 +11,7 @@ Opensource and community tools are favoured in this list, as they should be ever
   - [ReaperMania](https://www.youtube.com/@REAPERMania) - Amazing youtube channel to learn basics
 - [Adobe Audition](https://www.adobe.com/fr/products/audition.html) - For those who like Adobe products
 - [QuietTake Noise Remover](https://noiseremover.site/) - Free browser-local RNNoise cleanup for short speech recordings; compare original/cleaned audio and export WAV, without an account or audio upload. Limited to 50 MB and five minutes.
+- [PitchShiftLab](https://pitchshiftlab.com/) - Free browser-local WASM audio pitch (±12 semitones), key, and pitch-locked speed (0.5x–2.0x) changer with 16-bit WAV / 192 kbps MP3 export and zero uploads.
 
 ### Reaper Plugins
 As Reaper is one of the most used audio editing software, here are usefull plugins (native or not) for podcast audio editing.
